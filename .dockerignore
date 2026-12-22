@@ -1,9 +1,0 @@
-.git
-.github
-.pytest_cache
-.terraform
-.venv
-__pycache__
-tests
-*.pyc
-*.tfstate*
